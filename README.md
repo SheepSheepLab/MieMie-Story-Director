@@ -1,6 +1,14 @@
 # 咩咩故事导演 / MieMie Story Director
 
-> **1.1.0** 支持 Hub 0.9.0 的 Extension API2，机器包沿用 Package v1。正式安装包见 [GitHub Release](https://github.com/SheepSheepLab/MieMie-Story-Director/releases/tag/v1.1.0)，运行与安装的独立验证见 [Hub API2 接入说明](docs/HUB-API2.md)。
+**源码版本 `1.1.1`** · [最新正式版](https://github.com/SheepSheepLab/MieMie-Story-Director/releases/latest) · [下载与更新日志](https://github.com/SheepSheepLab/MieMie-Story-Director/releases) · [反馈问题](https://github.com/SheepSheepLab/MieMie-Story-Director/issues)
+
+> **独立版已弃用。** 本仓保留「故事导演」独立版的源码、历史发行和使用说明。后续功能由[咩咩预设管理](https://github.com/SheepSheepLab/MieMie-Preset-Manager)内置的「故事导演」接续。使用内置版前，请先停用旧独立脚本并刷新酒馆，避免重复处理同一条消息。
+
+点击面板标题或左上角图标，打开「关于与许可」。版本、[贡献者与致谢](AUTHORS.md)、开源许可证、品牌与素材、第三方声明均可离线查看。
+
+### 独立版兼容记录
+
+> **1.1.0** 支持 Hub 0.9.0 的 Extension API2，机器包沿用 Package v1。该版本安装包见 [GitHub Release](https://github.com/SheepSheepLab/MieMie-Story-Director/releases/tag/v1.1.0)，运行与安装的独立验证见 [Hub API2 接入说明](docs/HUB-API2.md)。
 
 宿主适配范围为原版 SillyTavern 1.14 至 1.19。验收使用各系列的官方标签与酒馆助手 4.11.3。
 
@@ -8,7 +16,7 @@
 
 咩咩故事导演让一个副 API 先规划本轮故事，再把大纲交给酒馆原本的主 API 扩写。玩家可以分别配置导演规划、最高指令和主 API 提示词；调试页可以检查实际发送的上下文与交接结果。
 
-当前版本为 **1.1.0**。历史 0.2.0 为首次 MieMie Extension Package v1。Owner 已确认功能、UI 和默认提示词；最新功能基线是已批准的 **0.1.5 实际实现**，包含三条固定默认提示词。0.1.22 继续作为原始实验基线和兼容回归参考。
+独立版收尾版本为 **1.1.1**。历史 0.2.0 为首次 MieMie Extension Package v1。Owner 已确认功能、UI 和默认提示词；最新功能基线是已批准的 **0.1.5 实际实现**，包含三条固定默认提示词。0.1.22 继续作为原始实验基线和兼容回归参考。
 
 正式 0.2.0 历史自动验证 **569 PASS / 0 FAIL / 0 SKIP**。本 API2 分支新增验收见 [Testing](docs/TESTING.md#api2-pre-main2026-10-20)；下句人工 Pending 属于原发行阶段。Desktop manual、Mobile manual、Real API manual 均为 **PENDING — post-release manual smoke test / follow-up**。Owner 已授权在人工 smoke test 前发布；自动检查不能代替人工验收。
 
@@ -24,7 +32,7 @@
 
 ## 安装
 
-酒馆助手直接导入 [MieMie-Story-Director-Extension-1.1.0.json](https://github.com/SheepSheepLab/MieMie-Story-Director/releases/download/v1.1.0/MieMie-Story-Director-Extension-1.1.0.json)。历史 [0.2.0 Release](https://github.com/SheepSheepLab/MieMie-Story-Director/releases/tag/v0.2.0) 附件如下。
+需要旧版时，在酒馆助手中直接导入 [MieMie-Story-Director-Extension-1.1.0.json](https://github.com/SheepSheepLab/MieMie-Story-Director/releases/download/v1.1.0/MieMie-Story-Director-Extension-1.1.0.json)。历史 [0.2.0 Release](https://github.com/SheepSheepLab/MieMie-Story-Director/releases/tag/v0.2.0) 附件如下。
 
 [MieMie-Story-Director-Extension-0.2.0.json](https://github.com/SheepSheepLab/MieMie-Story-Director/releases/download/v0.2.0/MieMie-Story-Director-Extension-0.2.0.json)
 
@@ -78,7 +86,7 @@
 
 需要支持预设读取、扩展变量和生成事件的酒馆助手，以及提供相应上下文的 SillyTavern。当前 Hub 协议校验使用固定 API2 源码夹具；锁定 0.8.1 的测试继续验证历史版本，未进入本分支生产 Runtime。界面需要现代浏览器的 dialog、popover、SVG 等能力。
 
-当前 1.1.0 说明与公开 SHA-256 见 [正式发行](https://github.com/SheepSheepLab/MieMie-Story-Director/releases/tag/v1.1.0)；历史 0.2.0 的结果和哈希见 [Final RC 报告](docs/FINAL-RC.md)，测试范围见 [测试说明](docs/TESTING.md)。[Phase 5 报告](docs/PHASE-5-REVIEW.md) 仅记录历史 0.1.4，不能用其大小或哈希验证 0.2.0。真实酒馆桌面、Hub 组合与实体手机检查见 [人工验收清单](docs/PREFLIGHT.md)，目前未代为执行。当前范围和后续事项见 [已知限制](docs/KNOWN-LIMITATIONS.md)。
+历史 1.1.0 说明与公开 SHA-256 见 [正式发行](https://github.com/SheepSheepLab/MieMie-Story-Director/releases/tag/v1.1.0)；历史 0.2.0 的结果和哈希见 [Final RC 报告](docs/FINAL-RC.md)，测试范围见 [测试说明](docs/TESTING.md)。[Phase 5 报告](docs/PHASE-5-REVIEW.md) 仅记录历史 0.1.4，不能用其大小或哈希验证 0.2.0。真实酒馆桌面、Hub 组合与实体手机检查见 [人工验收清单](docs/PREFLIGHT.md)，目前未代为执行。当前范围和后续事项见 [已知限制](docs/KNOWN-LIMITATIONS.md)。
 
 ## 本地构建
 
@@ -98,6 +106,8 @@ npm run check:reproducible
 `build/` 输出单脚本、更新元数据、Manifest 和 SHA256SUMS。构建不包含时间戳或随机构建 ID，校验失败会终止。完整规范、信任边界与发布步骤见 [Package 说明](docs/PACKAGE.md) 和 [Release 记录与后续安排](docs/RELEASE-PLAN.md)。
 
 ## 授权与品牌
+
+本项目由 SheepSheep 发起，通过官方 GitHub 命名空间 SheepSheepLab 维护与发布。各贡献者保留各自贡献的版权。你可以按 GPL 使用、研究、修改、再分发及商业使用软件。在适用法律允许的范围内，除另有明确约定外，本软件不提供任何担保。分发受 GPL 覆盖的软件时，须随附许可副本，并保留适用的版权、许可及无担保声明。分发修改版本时，须显著标明修改事实及相关日期，并按照 GPL 的要求提供对应源码及必要的构建材料。详见[署名与分发](ATTRIBUTION.md)与[项目源码](https://github.com/SheepSheepLab/MieMie-Story-Director)。
 
 软件代码采用 **GPL-3.0-or-later**，见 [LICENSE](LICENSE)。**咩咩角色、Logo、Icon 及指定美术资产不包含在软件 GPL 授权中**，使用范围见 [BRAND.md](BRAND.md) 与 [ASSETS-LICENSE.md](ASSETS-LICENSE.md)。正式 Icon 使用 Owner 确认的扩音器与场记板原始 PNG，透明度保持原样。参考代码和开发依赖说明见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
 

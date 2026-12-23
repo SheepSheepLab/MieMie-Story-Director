@@ -1,3 +1,4 @@
+import {mountMieMieAbout} from '../../about/page.js';
 import {createDirectorExtension} from '../director.js';
 import {mountDefaultPromptProtection} from './default-prompt-protection.js';
 import {mountOfficialDirectorPresentation} from './official-presentation.js';
@@ -14,9 +15,12 @@ export function createOfficialDirectorExtension(api,options) {
   const instance=createDirectorExtension(api,{...options,editorPresentation,presentation:args=>{
     view=mountOfficialDirectorPresentation(args);
     const {host, panel, resources, icon} = args;
+    const about=mountMieMieAbout({panel,heading:panel.querySelector('.director-heading strong'),
+      image:panel.querySelector('.director-heading img')});
+    resources.add(about.dispose);
     mountLauncherSettings({host, panel, header: panel.querySelector('.director-heading'), icon,
       appearance: options.launcherAppearance ?? createLauncherAppearance(host), resources, api, id: 'director-launcher',
-      dismissEditor:view.dismissEditor});
+      dismissEditor:()=>about.back() || view.dismissEditor()});
     if (options.protectDefaultPrompts) mountDefaultPromptProtection(args);
     return view;
   }});
