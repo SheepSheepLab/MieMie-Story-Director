@@ -88,13 +88,15 @@ D-001／D-002／D-003 继续冻结并复现原行为。没有改提示词、stor
 
 ## 13. 截图／人工检查入口
 
-[本地交互预览](../review/phase4/official-ui.html) 使用实际正式入口，无需导入酒馆。可用“模拟一轮”查看虚构 Debug 输出；点击球、侧栏、库操作与弹窗检查交互。
+> 归档说明　以下文件名对应当时本地生成的 `review/phase4/` 审阅材料，未随本仓库发布。可按 [Phase 4 测试说明](TESTING.md#phase-4-results) 使用[预览工具](../tools/preview-ui.mjs)和[浏览器检查工具](../tools/check-ui-browser.mjs)在本地生成当前检出版本的材料。原始测试结论仍对应 0.1.4。
 
-[浏览器结果与实测尺寸](../review/phase4/browser-results.json)
+本地交互预览（`official-ui.html`） 使用实际正式入口，无需导入酒馆。可用“模拟一轮”查看虚构 Debug 输出；点击球、侧栏、库操作与弹窗检查交互。
 
-[桌面主窗口](../review/phase4/desktop-expert.png) · [接口配置](../review/phase4/desktop-api.png) · [编辑框](../review/phase4/desktop-editor.png) · [模板](../review/phase4/desktop-template.png) · [菜单](../review/phase4/desktop-popover.png) · [调试](../review/phase4/desktop-debug.png)
+浏览器结果与实测尺寸（`browser-results.json`）
 
-[390px 主窗口](../review/phase4/mobile-expert.png) · [主 API](../review/phase4/mobile-writer.png) · [接口配置](../review/phase4/mobile-api.png) · [导演调试](../review/phase4/mobile-debug.png) · [编辑框](../review/phase4/mobile-editor.png) · [模板](../review/phase4/mobile-template.png) · [菜单](../review/phase4/mobile-popover.png) · [键盘可用高度](../review/phase4/mobile-keyboard-height.png)
+桌面主窗口（`desktop-expert.png`） · 接口配置（`desktop-api.png`） · 编辑框（`desktop-editor.png`） · 模板（`desktop-template.png`） · 菜单（`desktop-popover.png`） · 调试（`desktop-debug.png`）
+
+390px 主窗口（`mobile-expert.png`） · 主 API（`mobile-writer.png`） · 接口配置（`mobile-api.png`） · 导演调试（`mobile-debug.png`） · 编辑框（`mobile-editor.png`） · 模板（`mobile-template.png`） · 菜单（`mobile-popover.png`） · 键盘可用高度（`mobile-keyboard-height.png`）
 
 复现命令见 [TESTING.md](TESTING.md)。预览是审阅工具，不是发行脚本或安装包。
 
